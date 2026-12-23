@@ -1,0 +1,5 @@
+model,MAE all (days),RMSE all,MAE when RUL ≤ 10,bias when RUL ≤ 10,MAE when RUL ≤ 3
+constant,3.706,4.331,5.937,5.937,9.437
+lgbm_rul,0.934,1.338,1.606,1.6,1.005
+lstm_rul,1.59,1.834,1.574,1.464,0.235
+tft_rul,0.861,1.412,1.928,1.928,1.381

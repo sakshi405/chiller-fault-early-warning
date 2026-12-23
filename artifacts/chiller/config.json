@@ -1,0 +1,51 @@
+{
+  "steps": 56,
+  "cap_days": 14.0,
+  "lstm": {
+    "hidden": 32,
+    "layers": 1,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "batch": 64,
+    "epochs": 60,
+    "patience": 10
+  },
+  "tft": {
+    "hidden": 16,
+    "layers": 1,
+    "heads": 2,
+    "hidden_continuous": 8,
+    "dropout": 0.2,
+    "lr": 0.003,
+    "weight_decay": 0.001,
+    "batch": 64,
+    "epochs": 25,
+    "patience": 5
+  },
+  "lstm_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "tft_seeds": [
+    1,
+    2,
+    3
+  ],
+  "features": [
+    "cop_resid_now",
+    "Vibration_mm_s_now",
+    "Supply_Air_Temp_C_now",
+    "delta_T_now",
+    "kw_per_load_now",
+    "Indoor_Temp_C_now",
+    "outdoor_temp_now",
+    "load_now"
+  ],
+  "phase1_model": "lgbm",
+  "phase1_threshold": 0.5,
+  "fast": false
+}
